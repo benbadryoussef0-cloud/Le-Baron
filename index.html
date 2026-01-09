@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salon de Thé Le Baron</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #faf7f2;
+    color: #333;
+}
+
+header {
+    background-color: #6f4e37;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93');
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 48px;
+    background-color: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+section {
+    padding: 60px 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section h3 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 32px;
+    color: #6f4e37;
+}
+
+.menu-sections {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.menu-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.menu-card-content {
+    padding: 20px;
+}
+
+.menu-card h4 {
+    margin: 0 0 10px;
+    color: #6f4e37;
+}
+
+.menu-card button {
+    background-color: #6f4e37;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.menu-card button:hover {
+    background-color: #4a2f1b;
+}
+
+.menu-list {
+    display: none;
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+.menu-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px dashed #ccc;
+}
+
+.contact {
+    text-align: center;
+}
+
+footer {
+    background-color: #6f4e37;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Le Baron</h1>
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="accueil">
+    <h2>Bienvenue dans Le Baron</h2>
+</div>
+
+<section id="menu">
+<h3>Notre Menu</h3>
+
+<div class="menu-sections">
+
+<!-- BURGERS -->
+<div class="menu-card">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="Burgers">
+<div class="menu-card-content">
+<h4>Burgers</h4>
+<b>
+<li>Classic Burger <span>13 DT</span></li>
+<li>Chicken Burger <span>13 DT</span></li>
+<li>Tunisian Burger <span>15 DT</span></li>
+<li>Big Burger <span>17 DT</span></li>
+</b>
+</div>
+</div>
+
+<!-- OMELETTES -->
+<div class="menu-card">
+<img src="https://images.unsplash.com/photo-1510693206972-df098062cb71" alt="Omelettes">
+<div class="menu-card-content">
+<h4>Omelettes</h4>
+<b>
+<li>Nature <span>7 DT</span></li>
+<li>Fromage <span>9.5 DT</span></li>
+<li>Thon <span>9.5 DT</span></li>
+<li>Jambon <span>9.5 DT</span></li>
+</b>
+</div>
+</div>
+
+<!-- SANDWICHS -->
+<div class="menu-card">
+<img src="https://images.pexels.com/photos/461382/pexels-photo-461382.jpeg" alt="Sandwich">
+<div class="menu-card-content">
+<h4>Sandwichs</h4>
+<li><b>Thon <span>10 DT</span></b></li>
+<li><b>Jambon <span>10 DT</span></b></li>
+<li><b>Poulet Pané <span>11 DT</span></b></li>
+</ul>
+</div>
+</div>
+
+<!-- CRÊPES SALÉES -->
+<div class="menu-card">
+<img src="https://images.pexels.com/photos/14968245/pexels-photo-14968245.jpeg" alt="Crêpes salées">
+<div class="menu-card-content">
+<h4>Crêpes Salées</h4>
+<b>
+<li>Fromage <span>9 DT</span></li>
+<li>Thon <span>10 DT</span></li>
+<li>Jambon <span>10 DT</span></li>
+<li>Chicken Suprême <span>14 DT</span></li>
+</b>
+</div>
+</div>
+
+<!-- CRÊPES SUCRÉES -->
+<div class="menu-card">
+<img src="https://images.pexels.com/photos/6732239/pexels-photo-6732239.jpeg" alt="Crêpes sucrées">
+<div class="menu-card-content">
+<h4>Crêpes Sucrées</h4>
+<b>
+<li>Nutella <span>10 DT</span></li>
+<li>Banane Nutella <span>12 DT</span></li>
+<li>Amande <span>15 DT</span></li>
+<li>3 Chocolats <span>15 DT</span></li>
+</b>
+</div>
+</div>
+
+<!-- MOJITOS -->
+<div class="menu-card">
+<img src="https://images.pexels.com/photos/9259573/pexels-photo-9259573.jpeg" alt="Mojitos">
+<div class="menu-card-content">
+<h4>Mojitos</h4>
+<b>
+<li>Virgin Mojito <span>9 DT</span></li>
+<li>Blue / Red Mojito <span>11.9 DT</span></li>
+<li>Power Mojito <span>13.9 DT</span></li>
+</b>
+</div>
+</div>
+
+<!-- CHICHA -->
+<div class="menu-card">
+<img src="https://images.pexels.com/photos/7518749/pexels-photo-7518749.jpeg" alt="Chicha">
+<div class="menu-card-content">
+<h4>Chicha</h4>
+<b>
+<li>Chicha Classique <span>12 DT</span></li>
+<br>
+<li>Menu Chicha <span>15 DT :</span></li>
+<p><h4>Chicha aux choix+Eau 0.5L+Thé</h4></p>
+</b>
+</div>
+</div>
+
+<!-- COCKTAILS -->
+<div class="menu-card">
+<img src="https://images.unsplash.com/photo-1544145945-f90425340c7e" alt="Cocktails">
+<div class="menu-card-content">
+<h4>Cocktails</h4>
+<b>
+<li>Classic <span>10 DT</span></li>
+<li>Green Land <span>10 DT</span></li>
+<li>Summer Vibes <span>13 DT</span></li>
+</b>
+</div>
+</div>
+<!-- Boissons -->
+<div class="menu-card">
+<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Boissons">
+<div class="menu-card-content"> 
+<h4>Cafés</h4>
+<b>
+<li>Cappucin <span>4.2 DT</span></li>
+<li>Expresso <span>3.2 DT</span></li>
+<li>Thé <span>3.5 DT</span></li>
+<li>Chocolat Chaud <span>4 DT</span></li>
+<li>Jus de Fruits <span>4 DT</span></li>
+
+</b>
+
+
+
+
+
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h3>Contact</h3>
+<p>Adresse : Ennasr 2</p>
+<p>Téléphone : +216 00 000 000</p>
+<p>Email : lebaron@gmail.com</p>
+</section>
+
+<footer>
+<p>© 2026 Le Baron – Salon de Thé</p>
+</footer>
+
+<script>
+function toggleMenu(button) {
+    const menu = button.nextElementSibling;
+    menu.style.display = menu.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
